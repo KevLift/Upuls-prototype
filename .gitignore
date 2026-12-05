@@ -1,0 +1,35 @@
+# Dependencies
+/node_modules/
+
+# Next.js build output
+/.next/
+/out/
+/build/
+
+# Test output
+/coverage/
+/playwright-report/
+/test-results/
+
+# Local previews
+/.preview/
+
+# Local environment variables
+.env*
+!.env.example
+
+# TypeScript build info
+*.tsbuildinfo
+
+# Deployment
+/.vercel/
+
+# Package-manager logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Operating-system files
+.DS_Store
+Thumbs.db
