@@ -90,12 +90,15 @@ figcaption { font-size: 12px; color: #6f6d60; letter-spacing: .025em; line-heigh
 .home-hero h1 em { color: #d0b98c; }
 .hero-description { color: #dcd6ca; margin-top: 30px; font-size: 16px; letter-spacing: .025em; }
 .button { display: inline-flex; min-height: 53px; padding: 16px 27px; align-items: center; justify-content: center; font-size: 11px; font-weight: 450; letter-spacing: .16em; line-height: 1.5; border: 1px solid var(--gold); transition: color .3s, background .3s, border-color .3s; text-align: center; }
-.button--hero { margin-top: 38px; background: var(--ivory); color: var(--navy); border-color: var(--ivory); min-width: 207px; }
+.button--hero { margin-top: 38px; background: var(--ivory); color: var(--navy); border-color: var(--ivory); width: min(300px, 100%); min-height: 52px; padding-block: 0; border-radius: 999px; }
 .button--hero:hover { background: #d8c5a3; border-color: #d8c5a3; }
+.button.button--hero { font-size: 14px; font-weight: 650; letter-spacing: .01em; }
 .button--outline { color: var(--ivory); background: transparent; }
 .button--outline:hover { background: var(--ivory); color: var(--navy); border-color: var(--ivory); }
 .button--dark { background: var(--burgundy); color: var(--ivory); border-color: var(--burgundy); }
 .button--dark:hover { background: #632d3b; }
+.button { --glow-x: 50%; --glow-y: 50%; }
+.button:not(:disabled):hover, .button:focus-visible { color: #4b281b; border-color: #e8e4da; background: radial-gradient(ellipse 105px 56px at var(--glow-x) var(--glow-y), #fffef2 0%, #fff9d9 42%, #fff1c4 68%, rgb(255 241 196 / 0) 100%), #d8d8da; }
 .hero-bottom { position: absolute; bottom: 32px; left: 0; right: 0; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
 .scroll-cue { display: flex; gap: 13px; align-items: center; font-size: 10px; letter-spacing: .17em; white-space: nowrap; min-height: 40px; }
 .scroll-line { height: 35px; width: 1px; background: rgb(175 149 98 / .4); position: relative; overflow: hidden; }
@@ -113,7 +116,7 @@ figcaption { font-size: 12px; color: #6f6d60; letter-spacing: .025em; line-heigh
 /* Individual editorial chapters, each with its own rhythm. */
 .master-grid { display: grid; grid-template-columns: 1.03fr 1fr; align-items: center; gap: 12%; }
 .master-figure { position: relative; margin-left: 28px; }
-.master-video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #111b2b; object-fit: contain; }
+.master-video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #111b2b; object-fit: contain; border-radius: 18px; overflow: hidden; }
 .master-figure figcaption { max-width: 620px; }
 .portrait-side-note { position: absolute; left: -32px; top: 0; writing-mode: vertical-rl; transform: rotate(180deg); font-size: 10px; letter-spacing: .22em; color: #777365; }
 .master-copy { padding-block: 20px; }
@@ -522,4 +525,110 @@ figcaption { font-size: 12px; color: #6f6d60; letter-spacing: .025em; line-heigh
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+
+/* A quieter editorial scale, with the photographs and films as the focus. */
+body { font-size: 16px; line-height: 1.65; }
+h1, h2, h3 { font-weight: 500; line-height: 1.12; letter-spacing: -.025em; }
+h1 em, h2 em, h3 em { font-weight: 500; }
+h2 { font-size: clamp(42px, 4.2vw, 62px); }
+h3 { font-size: clamp(26px, 2.4vw, 34px); }
+.shell { width: min(1200px, calc(100% - 96px)); }
+.section-space { padding-block: clamp(72px, 8vw, 112px); }
+.eyebrow { font-size: 11px; letter-spacing: .13em; font-weight: 500; }
+.text-link, .button { font-size: 12px; letter-spacing: .1em; font-weight: 600; }
+.text-link { gap: 16px; }
+.link-rule { width: 28px; }
+.site-header { background: rgb(17 27 43 / .91); }
+.header-main { min-height: 76px; gap: 36px; }
+.brand-logo { width: 54px; height: 54px; }
+.brand-title { font-size: 17px; letter-spacing: .07em; }
+.desktop-nav { gap: clamp(15px, 2vw, 30px); }
+.desktop-nav a { font-size: 12px; letter-spacing: .06em; text-transform: none; }
+.home-hero { min-height: 650px; max-height: 840px; }
+.hero-copy { padding-top: 115px; padding-bottom: 70px; }
+.home-hero .hero-copy { display: flex; flex-direction: column; align-items: center; text-align: center; }
+.home-hero h1 { max-width: 650px; font-size: clamp(66px, 7vw, 94px); line-height: 1.02; }
+.hero-description { max-width: 360px; margin-top: 22px; font-size: 17px; line-height: 1.55; }
+.hero-copy .eyebrow { margin-bottom: 18px; letter-spacing: .14em; }
+.button--hero { margin-top: 28px; }
+.hero-bottom { bottom: 22px; }
+.hero-media-note { border: 0; max-width: 220px; }
+.master-grid { grid-template-columns: 1.12fr .88fr; gap: clamp(45px, 6vw, 90px); }
+.master-copy h2 { margin-bottom: 23px; }
+.master-copy > p:not(.eyebrow) { max-width: 410px; line-height: 1.65; }
+.master-copy .text-link { margin-top: 18px; }
+.master-figure { margin-left: 0; }
+.master-figure figcaption, .atelier-grid figcaption, .media-credit { font-size: 11px; }
+.portrait-side-note { display: none; }
+.craft-feature { min-height: 560px; height: 70vh; max-height: 760px; }
+.craft-feature-copy h2 { font-size: clamp(52px, 6vw, 82px); }
+.craft-feature-copy > p:not(.eyebrow) { margin-top: 18px; }
+.craft-feature-copy .text-link { margin-top: 18px; }
+.section-topline { margin-bottom: 42px; }
+.section-topline .eyebrow, .atelier-copy .eyebrow { margin-bottom: 14px; }
+.collection-grid { gap: 24px; }
+.collection-item--1, .collection-item--2 { padding-top: 0; }
+.collection-image { aspect-ratio: .82; }
+.collection-caption { margin-top: 12px; padding-top: 12px; }
+.collection-caption h3 { font-size: 29px; }
+.atelier-section { padding-top: 88px; }
+.atelier-grid { padding-top: 0; grid-template-columns: .85fr 1.15fr; gap: 7%; }
+.atelier-copy h2 { margin-bottom: 20px; }
+.atelier-image { aspect-ratio: 1.25; }
+.invitation { padding-block: 88px; }
+.invitation .eyebrow { margin-bottom: 14px; }
+.invitation h2 { font-size: clamp(42px, 4.5vw, 62px); }
+.invitation-copy { margin-top: 18px; }
+.invitation .button { margin-top: 26px; }
+.site-footer { padding-top: 55px; }
+.footer-grid { padding-bottom: 45px; }
+.brand-mark--footer .brand-logo { width: 70px; height: 70px; }
+.page-hero { min-height: 560px; height: 72svh; max-height: 760px; }
+.page-hero h1 { font-size: clamp(58px, 6vw, 82px); }
+.page-hero .hero-copy > p:last-child { margin-top: 20px; }
+.collection-opening { padding-top: 185px; padding-bottom: 65px; }
+.collection-opening h1 { font-size: clamp(60px, 6.6vw, 90px); }
+.collection-story { padding-block: 65px; gap: 9%; }
+.collection-story-copy h2 { font-size: clamp(48px, 5vw, 66px); }
+.collection-story-copy h2 em { font-size: 28px; margin-top: 12px; }
+.collection-story-copy > p:not(.eyebrow) { margin-top: 22px; }
+.process-row { padding-block: 45px; gap: 8%; }
+.process-copy h2 { font-size: clamp(38px, 4vw, 52px); }
+.contact-opening { padding-top: 175px; padding-bottom: 65px; }
+
+@media (max-width: 900px) {
+  .shell { width: calc(100% - 48px); }
+  .header-main { min-height: 72px; }
+  .master-grid { gap: 40px; }
+  .atelier-grid { gap: 40px; }
+}
+@media (max-width: 700px) {
+  .shell { width: calc(100% - 40px); }
+  .section-space { padding-block: 65px; }
+  .home-hero { min-height: 620px; height: 88svh; }
+  .home-hero h1 { font-size: clamp(52px, 12vw, 74px); }
+  .hero-copy { padding-top: 100px; padding-bottom: 85px; }
+  .hero-description { font-size: 16px; max-width: 285px; }
+  .hero-bottom { bottom: 17px; }
+  .hero-media-note { max-width: 130px; }
+  .master-grid, .atelier-grid { grid-template-columns: 1fr; gap: 30px; }
+  .master-figure { margin: 0; }
+  .master-copy { padding: 0; }
+  .master-copy h2, .atelier-copy h2 { font-size: clamp(42px, 10vw, 56px); }
+  .craft-feature { min-height: 520px; height: 72svh; }
+  .craft-feature-copy h2 { font-size: clamp(52px, 12vw, 72px); }
+  .collection-grid { grid-template-columns: 1fr 1fr; gap: 22px 14px; }
+  .collection-item--2 { grid-column: 1 / -1; width: 100%; margin: 0; }
+  .collection-item--2 .collection-image { aspect-ratio: 1.5; }
+  .collection-caption h3 { font-size: 26px; }
+  .atelier-section { padding-top: 65px; }
+  .atelier-image { aspect-ratio: 1.15; }
+  .invitation { padding-block: 70px; }
+  .invitation h2 { font-size: 45px; }
+  .page-hero { min-height: 570px; height: 80svh; }
+  .page-hero h1 { font-size: clamp(50px, 11vw, 72px); }
+  .collection-opening { padding-top: 160px; }
+  .collection-opening h1 { font-size: clamp(50px, 11vw, 74px); }
+  .collection-story { padding-block: 45px; }
 }

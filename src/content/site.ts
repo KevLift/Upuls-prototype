@@ -27,7 +27,7 @@ export const media = {
     poster: "/media/images/hero/hero-poster.webp",
     src: "/media/videos/hero-tailoring.mp4",
     alt: "A cinematic study of the art of tailoring",
-    note: "The Art of Tailoring · cinematic film",
+    note: "",
   } as Film,
   heritage: {
     poster: "/media/images/heritage/master-tailor-portrait.webp",
@@ -55,8 +55,8 @@ export const collections = [
   {
     id: "ceremonial",
     title: "Ceremonial",
-    subtitle: "For life’s defining occasions.",
-    description: "An exploration of occasion dressing: a considered silhouette, a quieter palette, and details that mark the moment. Discuss your occasion and the possibilities of a personal commission.",
+    subtitle: "For special occasions.",
+    description: "Tailoring for the moments that matter. Tell us about your occasion and the look you have in mind.",
     image: "/media/images/collections/ceremonial.webp",
     alt: "Reference photograph of a dark formal suit on a mannequin",
     credit: "Jonathan Lusilva / Pexels",
@@ -65,8 +65,8 @@ export const collections = [
   {
     id: "classic",
     title: "Classic",
-    subtitle: "An enduring sense of style.",
-    description: "The enduring language of tailoring, expressed through balanced proportions and thoughtful cloth. A starting point for a wardrobe that feels at ease with the person wearing it.",
+    subtitle: "For everyday confidence.",
+    description: "A balanced silhouette and thoughtful cloth make this a versatile place to begin.",
     image: "/media/images/collections/classic.webp",
     alt: "Reference photograph of a blue pinstripe suit on a tailor’s mannequin",
     credit: "Roberto Montoya / Pexels",
@@ -75,8 +75,8 @@ export const collections = [
   {
     id: "signature",
     title: "Signature",
-    subtitle: "Distinctly, unmistakably yours.",
-    description: "A more individual expression of tailoring. Texture, tone and the smallest choices become a conversation about personal style, rather than a prescribed way to dress.",
+    subtitle: "For individual style.",
+    description: "Explore colour, texture and detail to make the garment your own.",
     image: "/media/images/collections/signature.webp",
     alt: "Reference photograph of a textured brown jacket on a dress form",
     credit: "Zayona Fashion / Pexels",

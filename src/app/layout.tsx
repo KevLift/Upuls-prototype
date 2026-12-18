@@ -3,6 +3,7 @@ import localFont from "next/font/local";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { Motion } from "@/components/reveal";
+import { ButtonGlow } from "@/components/button-glow";
 import { siteOrigin } from "@/lib/metadata";
 import "./globals.css";
 
@@ -24,5 +25,5 @@ export const metadata: Metadata = {
 export const viewport: Viewport = { themeColor: "#111B2B" };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="en" className={`${cormorant.variable} ${jost.variable}`}><body><a className="skip-link" href="#main-content">Skip to content</a><Header /><main id="main-content" tabIndex={-1}><Motion>{children}</Motion></main><Footer /></body></html>;
+  return <html lang="en" className={`${cormorant.variable} ${jost.variable}`}><body><ButtonGlow /><a className="skip-link" href="#main-content">Skip to content</a><Header /><main id="main-content" tabIndex={-1}><Motion>{children}</Motion></main><Footer /></body></html>;
 }
